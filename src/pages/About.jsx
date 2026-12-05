@@ -95,7 +95,7 @@ export default function About() {
             <p className="text-sm text-slate-600 leading-relaxed">
               Backed by over a decade of commissioning control panels, Rockwell,
               Siemens, and L&amp;T PLCs, SCADA networks, and field
-              instrumentation[cite: 5].
+              instrumentation.
             </p>
           </div>
 

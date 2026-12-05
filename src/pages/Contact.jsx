@@ -31,7 +31,7 @@ export default function Contact() {
             <p className="text-slate-600 leading-relaxed">
               Looking for a Rockwell System Integrator, Siemens/L&amp;T
               PLC-SCADA programming, field instrumentation, or custom embedded
-              IoT hardware? Reach out to our engineering team[cite: 5].
+              IoT hardware? Reach out to our engineering team.
             </p>
           </div>
 

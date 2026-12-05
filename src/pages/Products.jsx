@@ -9,7 +9,7 @@ const SOLUTIONS = [
     category: "PLC & SCADA Automation",
     title: "Rockwell Automation System Integration",
     badge: "Recognized System Integrator",
-    desc: "End-to-end turnkey process automation as a Recognized Rockwell Automation System Integrator—covering architecture design, panel engineering, programming, and commissioning[cite: 5].",
+    desc: "End-to-end turnkey process automation as a Recognized Rockwell Automation System Integrator—covering architecture design, panel engineering, programming, and commissioning.",
     specs: [
       "ControlLogix, CompactLogix & Micro800 PLC Programming",
       "FactoryTalk View SE/ME HMI & Plant-Wide SCADA",
@@ -86,7 +86,7 @@ export default function Products() {
           <p className="text-slate-600 text-base md:text-lg leading-relaxed">
             From Recognized Rockwell Automation integration and Siemens/L&amp;T
             PLC-SCADA projects to field instrumentation and custom embedded IoT
-            hardware, we deliver complete process automation[cite: 5].
+            hardware, we deliver complete process automation.
           </p>
         </div>
 
